@@ -1,0 +1,10 @@
+{
+  "name": "launch-week",
+  "version": "1.0.0",
+  "description": "Get your app's first users for free: a launch week across Peerlist Launchpad, Microlaunch, Show HN and Product Hunt, plus a free-tool page you own that keeps visitors' emails (with opt-in) after the launch spike ends.",
+  "author": {
+    "name": "McGivney Media",
+    "email": "shannon@mcgivneymedia.com"
+  },
+  "keywords": ["launch", "product-hunt", "show-hn", "lead-magnet", "vibe-coding", "lovable", "students"]
+}

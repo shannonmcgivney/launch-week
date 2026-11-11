@@ -1,0 +1,13 @@
+LAUNCH WEEK: START HERE
+
+Using Claude.ai or the Claude app?
+  1. Open the "claude-ai-uploads" folder.
+  2. In Claude: Customize > Skills > + Add > Upload skill.
+  3. Upload the 2 zips from that folder (you can select them both at once).
+  Do NOT upload the big pack zip. Claude only accepts one skill per file.
+
+Using Claude Code?
+  Copy everything in the "skills" folder into ~/.claude/skills/
+
+Then ask Claude: "Nobody is using my app. Plan my launch week." and give it your app's link.
+Full instructions are in README.md.
