@@ -4,7 +4,9 @@ You built the app. It works. Nobody's using it. That's a distribution problem, n
 
 These two Claude skills plan that launch week and build the page that keeps the visitors.
 
-**[⬇️ Download the pack](https://github.com/shannonmcgivney/launch-week/releases/latest/download/Launch-Week-Pack-UNZIP-FIRST.zip)** (or grab just the 2 skill zips from [`claude-ai-uploads/`](claude-ai-uploads/)).
+**[⬇️ Download the pack](https://github.com/shannonmcgivney/launch-week/releases/latest/download/Launch-Week-Pack-UNZIP-FIRST.zip)** (or grab just the 2 skill zips from the [latest release](https://github.com/shannonmcgivney/launch-week/releases/latest)).
+
+Use this link, not GitHub's green Code button, which zips the whole repo instead of just the skill.
 
 ## What's inside
 
